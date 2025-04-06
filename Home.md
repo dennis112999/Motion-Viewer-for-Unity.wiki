@@ -27,5 +27,5 @@ A in-editor animation preview tool designed to manage and preview animations wit
 ---
 
 [📦 Installation](https://github.com/dennis112999/Motion-Viewer-for-Unity/wiki/%F0%9F%93%A6-Installation) | 
-[🚀 Getting Started]()
+[🚀 Getting Started](https://github.com/dennis112999/Motion-Viewer-for-Unity/wiki/%F0%9F%9A%80-Getting-Started)
 
